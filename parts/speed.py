@@ -1,4 +1,2 @@
-# Card: how fast is it?
-# iss["velocity"] is the speed in km/h
 def speed(iss):
-    return ""
+    return f"<p>Speed: {round(iss['velocity'])} km/h</p>"
