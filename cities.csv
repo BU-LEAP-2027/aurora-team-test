@@ -1,0 +1,101 @@
+city,country,latitude,longitude
+Boston,US,42.36,-71.06
+New York,US,40.71,-74.01
+Los Angeles,US,34.05,-118.24
+Chicago,US,41.85,-87.65
+Miami,US,25.77,-80.19
+Houston,US,29.76,-95.36
+Seattle,US,47.61,-122.33
+Anchorage,US,61.22,-149.9
+Honolulu,US,21.31,-157.86
+Denver,US,39.74,-104.98
+Toronto,CA,43.65,-79.38
+Vancouver,CA,49.25,-123.12
+Montreal,CA,45.51,-73.59
+Mexico City,MX,19.43,-99.13
+Havana,CU,23.13,-82.38
+Panama City,PA,8.99,-79.52
+Bogotá,CO,4.61,-74.08
+Lima,PE,-12.04,-77.03
+Quito,EC,-0.23,-78.52
+Caracas,VE,10.49,-66.88
+São Paulo,BR,-23.55,-46.64
+Rio de Janeiro,BR,-22.91,-43.18
+Manaus,BR,-3.1,-60.02
+Buenos Aires,AR,-34.61,-58.38
+Santiago,CL,-33.46,-70.65
+Punta Arenas,CL,-53.16,-70.91
+Montevideo,UY,-34.9,-56.19
+Reykjavik,IS,64.14,-21.9
+Dublin,IE,53.33,-6.25
+London,GB,51.51,-0.13
+Paris,FR,48.85,2.35
+Madrid,ES,40.42,-3.7
+Lisbon,PT,38.73,-9.15
+Rome,IT,41.89,12.51
+Berlin,DE,52.52,13.41
+Oslo,NO,59.91,10.75
+Stockholm,SE,59.33,18.07
+Helsinki,FI,60.17,24.94
+Warsaw,PL,52.23,21.01
+Athens,GR,37.98,23.73
+Istanbul,TR,41.01,28.95
+Moscow,RU,55.75,37.62
+Kyiv,UA,50.45,30.52
+Cairo,EG,30.06,31.25
+Lagos,NG,6.45,3.39
+Dakar,SN,14.69,-17.44
+Nairobi,KE,-1.28,36.82
+Addis Ababa,ET,9.02,38.75
+Kinshasa,CD,-4.33,15.31
+Johannesburg,ZA,-26.2,28.04
+Cape Town,ZA,-33.93,18.42
+Luanda,AO,-8.84,13.23
+Casablanca,MA,33.59,-7.61
+Algiers,DZ,36.73,3.09
+Antananarivo,MG,-18.91,47.54
+Dubai,AE,25.08,55.31
+Riyadh,SA,24.69,46.72
+Tehran,IR,35.69,51.42
+Karachi,PK,24.86,67.01
+Mumbai,IN,19.07,72.88
+Delhi,IN,28.65,77.23
+Kolkata,IN,22.56,88.36
+Colombo,LK,6.94,79.85
+Dhaka,BD,23.71,90.41
+Kathmandu,NP,27.7,85.32
+Almaty,KZ,43.25,76.91
+Novosibirsk,RU,55.02,82.93
+Yakutsk,RU,62.03,129.72
+Vladivostok,RU,43.11,131.87
+Beijing,CN,39.91,116.4
+Shanghai,CN,31.22,121.46
+Hong Kong,HK,22.28,114.17
+Taipei,TW,25.05,121.53
+Seoul,KR,37.57,126.98
+Tokyo,JP,35.69,139.69
+Manila,PH,14.6,120.98
+Bangkok,TH,13.75,100.5
+Hanoi,VN,21.02,105.84
+Singapore,SG,1.29,103.85
+Jakarta,ID,-6.21,106.85
+Kuala Lumpur,MY,3.14,101.69
+Ulaanbaatar,MN,47.91,106.88
+Perth,AU,-31.95,115.86
+Darwin,AU,-12.46,130.84
+Sydney,AU,-33.87,151.21
+Melbourne,AU,-37.81,144.96
+Auckland,NZ,-36.85,174.76
+Wellington,NZ,-41.29,174.78
+Port Moresby,PG,-9.48,147.15
+Suva,FJ,-18.14,178.43
+Noumea,NC,-22.27,166.45
+Papeete,PF,-17.53,-149.57
+Nuuk,GL,64.18,-51.72
+Tashkent,UZ,41.26,69.22
+Baghdad,IQ,33.34,44.4
+Khartoum,SD,15.55,32.53
+Accra,GH,5.56,-0.2
+Dar es Salaam,TZ,-6.82,39.27
+Maputo,MZ,-25.97,32.58
+Hobart,AU,-42.88,147.33

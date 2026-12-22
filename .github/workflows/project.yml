@@ -1,0 +1,44 @@
+# Every pull request runs your tests. Every change on main also puts your page online.
+name: Project
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  id-token: write # lets GitHub prove to AWS which repo it is, so no password is stored
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.15"
+      - run: pip install -r requirements.txt
+      - run: pytest
+
+  deploy:
+    needs: test # red tests = nothing goes online
+    if: github.event_name == 'push' && vars.AWS_ROLE_ARN != '' && !github.event.repository.is_template
+    runs-on: ubuntu-latest
+    env:
+      FUNCTION_NAME: ${{ github.event.repository.name }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: zip -r lambda.zip . -x ".git/*" ".github/*" "guide/*" "test_*" "*.md"
+      - uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION }}
+      - name: Send it to AWS
+        run: |
+          aws lambda update-function-code --function-name "$FUNCTION_NAME" --zip-file fileb://lambda.zip
+          aws lambda wait function-updated --function-name "$FUNCTION_NAME"
+      - name: Show our address
+        run: |
+          url=$(aws lambda get-function-url-config --function-name "$FUNCTION_NAME" --query FunctionUrl --output text)
+          echo "### Your page: $url" >> "$GITHUB_STEP_SUMMARY"
